@@ -1,0 +1,19 @@
+<h2>Edit Transaction</h2>
+
+<form method="POST">
+    {% csrf_token %}
+
+    <input type="text" name="title" value="{{ transaction.title }}">
+
+    <input type="number" name="amount" value="{{ transaction.amount }}">
+
+    <select name="transaction_type">
+        <option value="income">Income</option>
+        <option value="expense">Expense</option>
+    </select>
+
+    <button type="submit">Update</button>
+
+</form>
+
+<a href="/">Back</a>

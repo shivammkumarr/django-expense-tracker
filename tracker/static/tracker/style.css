@@ -1,0 +1,142 @@
+/* Page background */
+
+body{
+    background-color:#1e293b;
+    font-family:Arial, Helvetica, sans-serif;
+    color:white;
+    padding:20px;
+}
+
+/* Title */
+
+h1{
+    font-size:32px;
+    margin-bottom:20px;
+}
+
+/* Summary box */
+
+.summary{
+    background:#0f172a;
+    padding:15px;
+    border-radius:8px;
+    margin-bottom:20px;
+    font-size: x-large;
+}
+
+/* Income text */
+
+.income{
+    color:#22c55e;
+    font-weight:bold;
+}
+
+/* Expense text */
+
+.expense{
+    color:#ef4444;
+    font-weight:bold;
+}
+
+/* Balance badge */
+
+.balance{
+    background:#2563eb;
+    padding:6px 12px;
+    border-radius:6px;
+    display:inline-block;
+    font-weight:bold;
+    font-size: large;
+}
+
+/* Transaction list */
+
+.transaction{
+background:#020617;
+padding:20px;
+margin:10px 0;
+border-radius:6px;
+font-size:50px;
+font-weight: 500;
+}
+/* Buttons */
+
+button{
+    padding:3px 8px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    margin-right:10px;
+    
+}
+
+/* Edit button */
+
+.edit-btn{
+
+    background:#f59e0b;
+    color:white;
+}
+
+.edit-btn:hover{
+    background:#d97706;
+}
+
+/* Delete button */
+
+.delete-btn{
+    background:#ef4444;
+    color:white;
+}
+
+.delete-btn:hover{
+    background:#dc2626;
+}
+
+/* Form section */
+
+form{
+    margin-top:20px;
+}
+
+/* Inputs */
+
+input, select{
+    padding:8px;
+    margin-right:5px;
+    border-radius:5px;
+    border:none;
+}
+
+/* Add button */
+
+.add-btn{
+    background:#22c55e;
+    color:white;
+}
+
+.add-btn:hover{
+    background:#16a34a;
+}
+
+.filter-buttons{
+margin:15px 0;
+}
+
+.filter-btn{
+padding:6px 14px;
+border:none;
+border-radius:6px;
+cursor:pointer;
+margin-right:6px;
+}
+
+.income-btn{
+background:#22c55e;
+color:white;
+}
+
+.expense-btn{
+background:#ef4444;
+color:white;
+}
